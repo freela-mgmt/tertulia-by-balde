@@ -8,7 +8,17 @@ export default function Menu(){
  useEffect(()=>{const g=new URLSearchParams(location.search).get('grupo');if(g&&groups[Number(g)]){pick(Number(g));document.getElementById("lista")?.scrollIntoView()}},[])
  const filtered=groups.map((g,i)=>({...g,items:g.items.filter(a=>(group===-1||group===i)&&norm(q).split(/\s+/).every(t=>norm(a.name+' '+a.description+' '+g.title).includes(t)))})).filter(g=>g.items.length)
  function select(i:number){pick(i);history.replaceState(null,'',i<0?'./':'?grupo='+i);document.getElementById('lista')?.scrollIntoView()}
- return <main><section id="capa"><a href="../">← {c.title}</a><div><img alt="" src="../1.webp"/><div><h1>{c.menu}</h1><p>{c.short}</p><small>{c.credit}</small></div></div></section>
+ return <main>
+ <section id="capa">
+  <div className="menuSheet">
+   <div className="menuRibbon" aria-hidden/>
+   <div className="menuSpread">
+    <div className="menuPhoto"><div><img alt="" src="../1.webp"/></div></div>
+    <div className="menuIntro"><div><h1>{c.menuCover}</h1><p>{c.menuIntro}</p></div></div>
+   </div>
+  </div>
+ </section>
+ <div className="menuLinks"><a href="../">← {c.name}</a><a href="#lista">{c.search} ↓</a></div>
  <section id="lista"><div className="find"><input type="search" placeholder={c.search} aria-label={c.search} value={q} onChange={e=>setQ(e.target.value)}/><select aria-label={c.all} value={group} onChange={e=>select(Number(e.target.value))}><option value="-1">{c.all}</option>{groups.map((g,i)=><option value={i} key={g.title}>{g.title}</option>)}</select></div>
  {(q||group!==-1)&&<button className="underline p-3" onClick={()=>{setQ('');select(-1)}}>{c.reset} ×</button>}
  {!filtered.length&&<p role="status">{c.none}</p>}

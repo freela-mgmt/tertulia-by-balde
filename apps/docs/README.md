@@ -18,3 +18,6 @@ Tipografia Playfair Display e Inter, cores em packages/config-tailwind, marca ti
 - [cafe.mp4](https://videos.pexels.com/video-files/6715426/6715426-hd_1920_1080_25fps.mp4) · [Licença](https://www.pexels.com/license/)
 - [cafe.mp4](https://videos.pexels.com/video-files/6201667/6201667-hd_1920_1080_24fps.mp4) · [Licença](https://www.pexels.com/license/)
 - [cafe.mp4](https://videos.pexels.com/video-files/9399042/9399042-hd_1920_1080_25fps.mp4) · [Licença](https://www.pexels.com/license/)
+## 2026-12-18 · Motion and menu update
+
+The homepage uses four illustrative product cutouts, a gesture-controlled gallery and an original procedural coffee bean. Three.js and Cannon load on the client. The espresso film and square loops use the four Pexels sources above. Contact links point to the business, and the preview collects no orders. Menu data lives in apps/web/content/menu.json. Prices are integer cents. The cover artwork is separate from the searchable list.

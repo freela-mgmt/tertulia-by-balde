@@ -31,37 +31,41 @@ header>span:last-child{text-align:right}
 .dock{@apply fixed bottom-3 left-1/2 -translate-x-1/2 z-30 text-black font-semibold bg-gradient-to-r from-brand via-soft to-soft flex gap-1 p-2 rounded-2xl shadow-xl}
 .dock a,.dock button{@apply py-3 px-5 rounded-xl}
 .dock button{display:none}
-.wheel{@apply relative text-center overflow-hidden pt-20; height:clamp(660px,60vw,940px)}
-.wheel>p{@apply font-display italic text-3xl mb-5}
-.wheel h2{@apply max-w-[13ch] mx-auto relative z-10}
-.orbit{position:absolute;width:min(39vw,510px);aspect-ratio:1;top:49%;left:50%;translate:-50%}
-.orbit img{@apply absolute w-full h-full object-cover rounded-full}
-.orbit img:nth-child(2){transform:rotate(90deg)}.orbit img:nth-child(3){transform:rotate(180deg)}.orbit img:nth-child(4){transform:rotate(270deg)}
-.switches{@apply absolute flex gap-2 left-3 bottom-16 rounded-full bg-paper p-2 pr-5}
-.wash{@apply bg-gradient-to-b from-line via-soft to-brand text-deep py-24}
-.frame{@apply mx-auto w-[94%] max-w-[1500px]}
-.frame>h2{@apply max-w-[12ch] mb-14}
-.feature,footer section{@apply rounded-2xl bg-paper/80 overflow-hidden pb-7}
-.feature img{@apply w-full object-cover aspect-[1.53]}
-.feature h3{@apply m-6}
-.feature p{@apply mx-6}
-#escolhas{@apply pb-24}
-.row{@apply mx-auto w-[86%] flex justify-between gap-10 items-center border-t border-ink/40 py-14}
-.row h2{font-size:clamp(2.4rem,4.4vw,6rem)}
-.row p{@apply mt-4 max-w-[52ch]}
-#galeria{@apply relative grid grid-cols-4 items-center overflow-hidden gap-x-4 gap-y-20 py-20;min-height:100svh}
-#galeria h2{@apply absolute inset-x-0 text-center z-10 text-4xl bg-paper/95 py-4}
-#galeria img{@apply object-cover w-full h-[32vh];transform:translateY(var(--shift,0))}
-#galeria img:nth-child(odd){transform:translateY(calc(-1 * var(--shift,0)));height:25vh}
-#galeria small{@apply absolute bottom-3 w-full text-center}
-.sign{@apply text-center text-[21vw] leading-[1.2] mb-10}
-footer section{@apply p-9}footer p{@apply mt-5}
-#capa{@apply text-white bg-ink py-6 px-[6%] bg-gradient-to-r from-ink from-30% via-brand via-30% to-ink to-60%}
-#capa>a{@apply font-semibold bg-ink rounded-md p-2}
-#capa>div{@apply flex items-center justify-center gap-[6vw] my-8}
-#capa img{@apply size-[min(26vw,290px)] object-cover}
-#capa h1{font-size:clamp(2.5rem,7vw,7rem)}
-#capa p{@apply my-3 max-w-[32ch]}
+#capa{@apply relative isolate text-white bg-deep}
+.menuSheet{@apply relative min-h-coverDesk max-w-[1140px] mx-auto pt-coverInset}
+.menuRibbon{@apply absolute inset-y-0 left-1/2 -translate-x-1/2 w-coverBand max-w-full bg-ink -z-10}
+.menuSpread{@apply flex flex-wrap w-full max-w-cover mx-auto text-right}
+.menuPhoto,.menuIntro{@apply w-1/2 flex}
+.menuPhoto>div{@apply w-full pl-coverInset py-coverPad}
+.menuPhoto img{@apply w-full h-coverPhoto object-cover object-center}
+.menuIntro>div{@apply w-full flex flex-col justify-center p-coverPad}
+.menuIntro h1{@apply text-8xl leading-[1.1] -mt-2}
+@media(min-width:1200px) {
+ #capa{@apply bg-gradient-to-r from-deep via-ink to-ink}
+ .menuSheet{@apply ml-0}
+ .menuRibbon{@apply hidden}
+}
+.menuIntro p{@apply mt-5 -mb-2 text-lg leading-loose}
+.menuLinks{@apply flex flex-wrap gap-x-8 gap-y-2 justify-center py-8 px-4 bg-ink text-paper font-medium underline text-sm}
+@media(max-width:1199px){
+ .menuSheet{@apply max-w-[940px] min-h-coverMid py-16}
+ .menuSpread{@apply max-w-[720px]}
+ .menuIntro h1{@apply text-6xl leading-[1.1]}
+ .menuPhoto>div{@apply pl-10}
+ .menuIntro>div{@apply pr-10}
+ .menuPhoto img{@apply h-coverTablet}
+}
+@media(max-width:767px){
+ .menuSheet{@apply max-w-[340px] pt-9 pb-11 min-h-0}
+ .menuRibbon{@apply top-coverPad bottom-12}
+ .menuSpread{@apply max-w-coverPhone}
+ .menuIntro,.menuPhoto{@apply w-full}
+ .menuIntro>div{@apply pt-0 px-2.5 pb-8}
+ .menuPhoto>div{@apply pl-2.5}
+ .menuPhoto img{@apply h-coverMobile}
+ .menuIntro h1{@apply text-[min(15.4vw,60px)] leading-[1.1]}
+ .menuLinks{@apply gap-x-4 text-xs}
+}
 #lista{@apply max-w-4xl mx-auto px-5 pb-20}
 .find{@apply sticky top-0 flex flex-wrap gap-2 bg-paper py-4 border-b border-line z-10}
 .find input,.find select{@apply p-3 border border-ink rounded-xl bg-white text-deep placeholder:text-dim min-w-0 max-w-full grow}
@@ -71,27 +75,199 @@ footer section{@apply p-9}footer p{@apply mt-5}
 #lista li{@apply flex justify-between items-baseline gap-3 py-5 border-b border-line text-lg}
 #lista strong{@apply whitespace-nowrap text-base}
 #lista li p{@apply text-dim text-base mt-1 max-w-[50ch]}
-@media(hover:hover){.heroBtn:hover,.dock a:hover{@apply bg-paper text-ink}.feature:hover,.action:hover{transform:translateY(-4px)}}
-@media(max-width:800px){
-header{@apply flex flex-col-reverse gap-4} header>span:last-child,.edges>a{display:none}
-.headline{@apply ml-[5%] flex-col items-start gap-7 py-40}
-.headline h1{font-size:min(16.6vw,92px)}
-.heroBtn{@apply ml-0 px-5 py-3 text-base}
-.edges{bottom:12%;justify-content:center}
-.dock{@apply flex-col text-center}.dock button{display:block}.dock:not(.show) a{display:none}
-.row{@apply flex-col items-start gap-4}.frame{@apply w-[90%]}
-.orbit{width:min(74vw,335px);top:48%}
-.wheel{height:655px}
-#galeria{@apply grid-cols-2 gap-2 py-10}
-#galeria img:nth-child(n){height:22vh}
-#galeria h2{@apply text-2xl}
-#capa>div{@apply flex-col text-center mb-0}
-#capa img{width:140px;height:140px}
-#capa{@apply bg-none}
-#lista h2{@apply text-3xl}
-.find input,.find select{width:100%}
+.alive,.still{overflow:clip}
+.contactGroup section,.bottom>*{position:relative;z-index:25}
+.service h2,.details p{text-shadow:0 1px 5px theme(colors.ink)}
+.hero{height:100svh}
+header a,#drop{@apply flex items-center gap-2}
+header img,.heroBtn img{@apply size-6}
+#drop{@apply relative py-3 font-semibold}
+#drop img{@apply absolute top-2 w-full h-16 pointer-events-none}
+.edges{@apply bottom-20}
+.sheen:hover,.sheen:focus-visible{background:linear-gradient(45deg,theme(colors.ink),theme(colors.deep),theme(colors.ink),theme(colors.deep));background-size:600% 100%;animation:shine 5s linear infinite alternate;color:white}
+@keyframes shine{to{background-position:100% 50%}}
+.dock{@apply bottom-0 rounded-b-none text-white from-ink via-deep to-ink;transition:bottom .2s}
+.dock.edge:not(:hover){bottom:-.35rem}
+.links{@apply flex gap-1}
+.dock a:hover,.dock a:focus-visible{@apply bg-paper text-ink}
+.wheel{@apply relative isolate text-center overflow-hidden pt-24; height:clamp(56.25rem,69.45vw,76rem)}
+.wheel>p{@apply font-display italic text-ink mb-6; font-size:clamp(2rem,4.17vw,5rem)}
+.titles{@apply relative mx-auto}
+.titles h2{@apply absolute inset-x-0 mx-auto max-w-[14ch] opacity-0; font-size:clamp(4.375rem,8vw,10rem);transition:opacity .2s}
+.titles .current{opacity:1}
+.rotor{position:absolute;left:50%;top:82%;width:min(80vw,90rem);aspect-ratio:1;transition:transform .5s ease-in-out}
+.arm{@apply absolute inset-0 pointer-events-none}
+.product{background-image:url('/tertulia-by-balde/produtos.webp');background-size:200% 200%;display:block;aspect-ratio:1}
+.p0{background-position:0 0}.p1{background-position:100% 0}.p2{background-position:0 100%}.p3{background-position:100% 100%}
+.arm .product{width:44%;position:absolute;left:28%;top:-7%}
+.spinning{animation:spin 3s linear infinite}
+@keyframes spin{to{rotate:360deg}}
+.switches{@apply absolute flex gap-2 left-4 bottom-20 items-center text-white p-2 rounded-full bg-ink z-10}
+.switches .control{@apply pr-3}
+.wash{@apply relative text-white bg-ink;animation:warm 25s linear infinite}
+@keyframes warm{
+ 0%,100%{background:linear-gradient(theme(colors.ink),theme(colors.deep))}
 }
+.wash::before,.wash::after{content:'';position:absolute;inset:0;pointer-events:none;animation:phase 25s linear infinite;z-index:-1}
+.wash{isolation:isolate}
+.wash::before{background:linear-gradient(theme(colors.deep),theme(colors.brand));}
+.wash::after{background:linear-gradient(theme(colors.brand),theme(colors.ink));animation-delay:-16.6667s}
+@keyframes phase{0%,66.6667%,100%{opacity:0}33.3333%{opacity:.62}}
+#escolhas{@apply pt-[15vw] pb-[12.25vw]}
+.story{@apply relative mx-auto w-[82%]}
+.story h2{@apply mb-12 max-w-[13ch];font-size:clamp(3rem,8vw,10rem)}
+.seal{@apply absolute right-0 top-0 w-[15vw] opacity-60}
+.cupMark{@apply relative inline-block}
+.cupMark .product{@apply absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none; width:500%;transition:width 1s ease}
+.cupMark.settled .product,.still .cupMark .product{width:150%}
+.categories{@apply grid grid-cols-3 gap-5}
+.feature{@apply flex flex-col gap-5 min-w-0;transition:none}
+.categoryPhoto{@apply relative overflow-hidden rounded-2xl h-[400px]}
+.categoryPhoto img,.categoryPhoto video{@apply absolute w-full h-full inset-0 object-cover}
+.categoryPhoto video{opacity:0;transition:opacity .2s}
+.alive .feature:is(:hover,:focus-visible) video{opacity:1}
+.cardText{@apply grow p-[3.75vw] py-20 rounded-2xl border border-white/80 bg-deep/30;min-height:26rem}
+.cardText h3,footer h3{@apply font-sans uppercase tracking-tight text-2xl font-bold mb-6}
+.cardText p,.details p{@apply text-lg}
+.strip{@apply overflow-hidden flex items-center mt-40 mb-56; height:24rem}
+.ribbon{@apply flex w-max flex-none gap-10 pr-10}
+.ribbon img{@apply flex-none h-[300px] object-cover rounded-xl w-[320px]}
+.ribbon img:nth-child(3n+1){width:220px;rotate:-5deg}
+.ribbon img:nth-child(3n+2){rotate:4deg}
+#preparo{@apply w-[73%] mx-auto}
+.service{@apply relative border-b-2 border-white/80 py-12}
+.service h2{@apply relative z-10 pointer-events-none; font-size:clamp(2.5rem,6vw,9rem)}
+.serviceIcon{@apply absolute right-0 top-8 w-20 -rotate-12}
+.service:nth-child(2) .serviceIcon{@apply -left-24 rotate-12}
+.details{@apply relative z-10 flex items-center justify-between gap-6 mt-10}
+.details p{@apply max-w-[48ch]}
+.details a{@apply bg-deep text-white my-0}
+.qr{@apply relative z-10 mt-6 flex flex-wrap gap-5 items-center text-sm underline}
+.qr img{@apply size-24 rounded-lg}
+.float{@apply absolute pointer-events-none opacity-0 left-0 top-0 w-48 h-60 object-cover rounded-xl;transition:opacity .2s;transform:translate(-50%,-50%) rotate(var(--tilt,0deg))}
+.float.product{height:auto}
+@media(hover:hover){.alive .service:hover .float{opacity:.86}.alive .service:not(:has(.details:hover)) .float{z-index:1}}
+#galeria{@apply relative overflow-hidden my-[30px];height:100svh;min-height:34rem}
+.wallLink{@apply absolute inset-0 grid content-center justify-items-center pointer-events-none z-[60] text-center}
+.wallLink small{@apply bg-paper px-4 pt-2 rounded-t-full italic}
+.wallLink a{@apply bg-paper text-ink uppercase text-xl font-bold px-6 pb-3 pt-1 rounded-full pointer-events-auto}
+.wallLink span{@apply block h-0.5 bg-ink w-full}
+.wallLink a:hover{@apply text-deep}
+.collage-item{transition:none;@apply absolute overflow-hidden rounded-sm cursor-grab select-none touch-none}
+.collage-item:active{@apply shadow-xl cursor-grabbing;transform:none}
+.collage-item img,.collage-item video,.collage-item span{@apply block w-full h-full object-cover pointer-events-none}
+.squareTile{aspect-ratio:1!important}
+.iconTile{@apply bg-ink rounded-full p-4}
+.credit{@apply absolute z-50 bottom-2 right-2 text-xs bg-paper py-1 px-2 rounded-full}
+.sign{@apply font-display text-center whitespace-nowrap leading-[1.5];font-size:21vw}
+.contactGroup{@apply relative flex justify-end items-stretch w-[91%] mx-auto gap-4}
+.contactGroup section{@apply border-2 border-white/80 rounded-2xl text-center flex flex-col justify-center items-center gap-4 p-8 w-[24%] min-h-72 bg-deep/30}
+.contactGroup h3{@apply text-xl mb-0}
+.contactGroup section a:not(.action){@apply underline}
+.contactGroup .action{@apply m-0 bg-deep}
+.stampHolder{@apply absolute left-6 top-0 w-[17vw] aspect-square;transition:rotate .3s}
+.stampHolder:hover{rotate:-15deg}
+.stamp{@apply block relative;animation:bounceBean 3s ease-in-out infinite}
+.stamp img:nth-child(2){@apply absolute w-3/5 left-[20%] top-[10%] opacity-0 rounded-full bg-ink;transition:opacity .25s}
+.stampHolder:hover img:nth-child(2){opacity:1}
+.stamp strong{@apply absolute bottom-[18%] left-1/2 -translate-x-1/2 text-sm whitespace-nowrap bg-ink px-3 py-1 rounded-full}
+@keyframes bounceBean{0%,100%,46%,82%{transform:translateY(0)}22%{transform:translateY(-26%)}64%{transform:translateY(-12%)}92%{transform:translateY(-4%)}}
+.bottom{@apply relative z-30 flex flex-wrap items-center justify-between gap-5 text-sm mx-auto w-[91%] pt-12 pb-52}
+#graos{@apply fixed inset-0 pointer-events-none w-full h-full z-20}
+.still *,.still .wash::before,.still .wash::after{animation-play-state:paused!important}
+@media(max-width:991px){
+ .dock{@apply flex-col text-center items-center px-4 py-1}
+ .dock button{@apply block py-2}
+ .links{@apply flex-col}
+ .dock:not(.show) .links{display:none}
+ .wheel{height:900px}
+ .strip{@apply mt-16 mb-24}
+ .bottom{@apply pb-80}
+ .rotor{width:90vw;top:73%}
+ .story{@apply w-[90%]}
+ .categories{@apply grid-cols-1}
+ .cardText{@apply min-h-0 p-10}
+ .feature{@apply gap-3}
+ .serviceIcon{@apply w-14}
+ #preparo{@apply w-[86%]}
+ .service:nth-child(2) .serviceIcon{@apply left-auto right-0}
+ .details{@apply flex-wrap}
+ .contactGroup section{@apply w-[36%] px-4}
+}
+@media(max-width:767px){
+ header{@apply flex flex-col-reverse gap-4}header>span:last-child{display:none}
+ .headline{@apply ml-[5%] flex-col items-start gap-7 py-40}
+ .headline h1{font-size:min(16.6vw,92px)}
+ .heroBtn{@apply ml-0 px-5 py-3 text-base}
+ .edges{@apply bottom-20 text-xs}
+ .control{@apply text-xs gap-1}
+ .wheel{height:560px}
+ .wheel>p{@apply text-2xl mb-8}
+ .titles h2{font-size:min(12vw,3.3rem);line-height:1.06}
+ .rotor{width:min(100vw,26rem);top:76%}
+ .switches{@apply bottom-10 left-1/2 -translate-x-1/2 whitespace-nowrap p-1}
+ .switches button:not(.control),.control span{@apply size-10}
+ #escolhas{@apply py-12}
+ .story h2{@apply text-[11.5vw] max-w-[11ch]}
+ .categories{@apply gap-6}
+ .cardText{@apply px-7 py-10}
+ .cardText p,.details p{@apply text-base}
+ .strip{@apply mt-20 mb-24 h-64}
+ .ribbon img,.ribbon img:nth-child(n){@apply w-56 h-56}
+ #preparo{@apply w-[90%]}
+ .details{@apply mt-6}
+ .service h2{@apply pr-12 text-[10vw]}
+ .serviceIcon{@apply w-12 top-11}
+ .qr{@apply gap-3 text-xs}
+ .qr img{@apply size-16}
+ .sign{@apply leading-[2]}
+ .contactGroup{@apply flex-col}
+ .contactGroup section{@apply w-full min-h-64}
+ .stampHolder{@apply relative order-last mx-auto top-20 left-0 w-44}
+ .bottom{@apply pt-52 pb-[48vh] justify-center}
+ .collage-item:nth-child(even){touch-action:pan-y}
+ #lista h2{@apply text-3xl}
+ .find input,.find select{width:100%}
+}
+@media(min-width:768px){
+ .wheel{padding-top:100px}
+ .wheel>p{line-height:1;margin-bottom:23px}
+ .titles h2{max-width:96%;font-size:min(7.5vw,9rem)}
+ .rotor{top:70.66%}
+ .arm .product{width:39.6%;left:30.2%;top:-11.05%}
+ .arm .p1{width:36%;left:32%;top:-9.25%}
+ .arm .p2,.arm .p3{width:42%;left:29%;top:-12.25%}
+}
+@media(min-width:768px) and (max-width:991px){
+ .rotor{top:67.9%}
+ .arm .product{width:46%;left:27%;top:-20.2%}
+}
+@media(max-width:767px){
+ .rotor{top:80%}
+ .arm .product{width:50%;left:25%;top:-14.8%}
+}
+@media(min-width:992px){
+ .dock{width:min(746px,75vw);justify-content:center}
+ .links{width:100%;justify-content:space-around}
+ .dock.edge:not(:hover):not(:focus-within){bottom:-1.25rem}
+ .dock a{padding-block:13px}
+ .story h2{max-width:11ch}
+ .strip{margin-top:6rem;margin-bottom:11rem}
+}
+@media(max-width:991px){
+ .dock.show{bottom:0!important;transition:none}
+ .dock.show button{position:relative;z-index:1}
+ .dock.show .links{
+  @apply absolute bottom-0 flex items-center justify-center w-screen bg-gradient-to-b from-ink to-deep text-white;
+  left:50%;height:100vh;height:100dvh;transform:translateX(-50%);
+  padding:calc(1rem + env(safe-area-inset-top)) 0 calc(4rem + env(safe-area-inset-bottom));overflow-y:auto;overscroll-behavior:contain
+ }
+ .dock.show .links a{@apply font-display font-bold tracking-tight leading-tight; font-size:clamp(1.6rem,min(9vw,7vh),5rem);padding:clamp(.25rem,1.4vh,1rem) 1rem}
+ .alive .dock.show .links{animation:openMenu .4s ease both}
+ .alive .dock.show button span{animation:turnIcon .3s ease both}
+ html:has(.dock.show){overflow:hidden}
+}
+@keyframes openMenu{from{transform:translate(-50%,-140%)}to{transform:translate(-50%,0)}}
+@keyframes turnIcon{from{transform:rotate(-90deg)}to{transform:rotate(0)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 }
-@media(max-width:800px){.edges{bottom:88px}.headline{padding-bottom:165px}.switches{bottom:86px}}
-@media(max-width:359px){.switches{left:0;font-size:12px;padding-right:4px}.control{font-size:12px}}
