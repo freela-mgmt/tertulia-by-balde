@@ -1,0 +1,1 @@
+module.exports={theme:{extend:{colors:{brand:'#EC4899',soft:'#F9A8D4',accent:'#8B5CF6',paper:'#FDF2F8',ink:'#831843',deep:'#0F172A',line:'#FBCFE8',dim:'#475569',mist:'#F1EEF5'},fontFamily:{display:['Playfair Display Variable','serif'],sans:['Inter Variable','sans-serif']}}}}

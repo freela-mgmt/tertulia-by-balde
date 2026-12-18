@@ -1,0 +1,1 @@
+export function Brand({name,sub}:{name:string,sub:string}){return <span className="inline-block text-center"><b className="font-display text-[2.8rem] leading-none tracking-tight">{name}</b><small className="block mt-2 uppercase text-[.62rem] font-bold tracking-[.27em]">{sub}</small></span>}

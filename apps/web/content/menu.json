@@ -1,0 +1,658 @@
+[
+  {
+    "title": "Bebidas quentes",
+    "pic": 2,
+    "items": [
+      {
+        "name": "Expresso",
+        "cents": 990,
+        "description": ""
+      },
+      {
+        "name": "Expresso duplo",
+        "cents": 1490,
+        "description": ""
+      },
+      {
+        "name": "Pingado",
+        "cents": 1390,
+        "description": "Expresso e leite vaporizado"
+      },
+      {
+        "name": "Mocha latte",
+        "cents": 1990,
+        "description": "Expresso e leite vaporizado com ganache, paçoca ou caramelo artesanal"
+      },
+      {
+        "name": "Cappuccino",
+        "cents": 1590,
+        "description": "Expresso, leite vaporizado, cacau e canela opcional"
+      },
+      {
+        "name": "Cappuccino caramelo",
+        "cents": 2190,
+        "description": "Cappuccino com borda de caramelo artesanal"
+      },
+      {
+        "name": "Cappuccino Nutella",
+        "cents": 2540,
+        "description": "Expresso de 20 ml, leite vaporizado, cacau, canela opcional e borda de Nutella"
+      },
+      {
+        "name": "Macchiato",
+        "cents": 1250,
+        "description": "Expresso e espuma de leite"
+      },
+      {
+        "name": "Chocolate quente",
+        "cents": 1850,
+        "description": "Leite vaporizado, ganache e cacau 60%"
+      },
+      {
+        "name": "Chocolate quente Tertúlia",
+        "cents": 2290,
+        "description": "Chocolate quente com borda de ganache. Dose opcional de licor de chocolate por mais R$ 5,00"
+      },
+      {
+        "name": "Ovomaltine",
+        "cents": 1690,
+        "description": "Leite vaporizado com Ovomaltine"
+      },
+      {
+        "name": "Carioca",
+        "cents": 1250,
+        "description": "Expresso com água"
+      },
+      {
+        "name": "Chai latte",
+        "cents": 1790,
+        "description": "Leite vaporizado com especiarias"
+      },
+      {
+        "name": "Café especial",
+        "cents": 1590,
+        "description": "Escolha o grão e o método de preparo entre prensa francesa, italiana (Moka) e Hario V60"
+      }
+    ]
+  },
+  {
+    "title": "Cafés e chás gelados",
+    "pic": 12,
+    "items": [
+      {
+        "name": "Iced coffee",
+        "cents": 1890,
+        "description": "Expresso batido com gelo"
+      },
+      {
+        "name": "Iced coffee caramelo",
+        "cents": 2190,
+        "description": "Expresso com caramelo artesanal batido com gelo"
+      },
+      {
+        "name": "Cappuccino gelado",
+        "cents": 1990,
+        "description": "Expresso, leite vaporizado, gelo, cacau e canela opcional"
+      },
+      {
+        "name": "Cappuccino gelado caramelo",
+        "cents": 2390,
+        "description": "Expresso com caramelo, leite vaporizado, gelo, cacau e canela opcional"
+      },
+      {
+        "name": "Affogato",
+        "cents": 2190,
+        "description": "Duas bolas de sorvete de creme com expresso"
+      },
+      {
+        "name": "Coffee shake",
+        "cents": 2390,
+        "description": "Leite, expresso e sorvete de creme"
+      },
+      {
+        "name": "Orange coffee",
+        "cents": 2090,
+        "description": ""
+      },
+      {
+        "name": "Orange coffee flash",
+        "cents": 2290,
+        "description": "Suco de laranja, expresso, água com gás, mel e gelo"
+      },
+      {
+        "name": "Cold vanilla",
+        "cents": 2090,
+        "description": "Expresso, leite, xarope de baunilha e gelo"
+      },
+      {
+        "name": "Cold avelã",
+        "cents": 2090,
+        "description": "Expresso, leite, xarope de avelã e gelo"
+      },
+      {
+        "name": "Expresso tônica",
+        "cents": 2290,
+        "description": "Água tônica, xarope à escolha, expresso e gelo"
+      },
+      {
+        "name": "Chai gelado",
+        "cents": 2290,
+        "description": "Leite, especiarias e gelo"
+      },
+      {
+        "name": "Chai gelado caramelo",
+        "cents": 2490,
+        "description": "Leite, caramelo artesanal, especiarias e gelo"
+      },
+      {
+        "name": "Chá batido com fruta",
+        "cents": 1890,
+        "description": "Mate com gelo e limão, maracujá, acerola ou morango"
+      }
+    ]
+  },
+  {
+    "title": "Bebidas geladas e drinks",
+    "pic": 5,
+    "items": [
+      {
+        "name": "Soda italiana",
+        "cents": 1790,
+        "description": "Água com gás, xarope à escolha e gelo"
+      },
+      {
+        "name": "Limonada suíça",
+        "cents": 2090,
+        "description": "Morango, maracujá ou limão com água, leite condensado e gelo"
+      },
+      {
+        "name": "Milkshake",
+        "cents": 2390,
+        "description": "Leite e sorvete com morango, chocolate, Ninho ou Ovomaltine"
+      },
+      {
+        "name": "Ovomaltine gelado",
+        "cents": 1590,
+        "description": "Leite, Ovomaltine e gelo"
+      },
+      {
+        "name": "Leite batido",
+        "cents": 990,
+        "description": "Nescau ou Nesquik com leite e gelo"
+      },
+      {
+        "name": "Suco",
+        "cents": 1590,
+        "description": "Melancia, limão, maracujá, morango ou acerola com água mineral e gelo"
+      },
+      {
+        "name": "Refrigerante",
+        "cents": 790,
+        "description": "Coca-Cola ou guaraná, comum ou zero"
+      },
+      {
+        "name": "Água sem gás",
+        "cents": 550,
+        "description": ""
+      },
+      {
+        "name": "Água com gás",
+        "cents": 650,
+        "description": ""
+      },
+      {
+        "name": "Caipirinha Balde",
+        "cents": 3490,
+        "description": "Rum (50 ml), suco de limão tahiti (35 ml), expresso (40 ml), xarope de açúcar (50 ml) e gelo"
+      }
+    ]
+  },
+  {
+    "title": "Extras para bebidas",
+    "pic": null,
+    "items": [
+      {
+        "name": "Chantilly",
+        "cents": 300,
+        "description": ""
+      },
+      {
+        "name": "Caramelo",
+        "cents": 300,
+        "description": ""
+      },
+      {
+        "name": "Leite zero lactose",
+        "cents": 300,
+        "description": ""
+      },
+      {
+        "name": "Leite vegetal",
+        "cents": 690,
+        "description": ""
+      },
+      {
+        "name": "Doce de leite",
+        "cents": 400,
+        "description": ""
+      },
+      {
+        "name": "Ganache",
+        "cents": 500,
+        "description": ""
+      },
+      {
+        "name": "Nutella",
+        "cents": 900,
+        "description": ""
+      }
+    ]
+  },
+  {
+    "title": "Doces",
+    "pic": 8,
+    "items": [
+      {
+        "name": "Bolinho de chuva tradicional",
+        "cents": 1640,
+        "description": "6 unidades"
+      },
+      {
+        "name": "Bolinho de chuva de banana",
+        "cents": 1940,
+        "description": "6 unidades"
+      },
+      {
+        "name": "Bolinho de chuva de goiabada",
+        "cents": 2040,
+        "description": "6 unidades"
+      },
+      {
+        "name": "Bolinho de chuva de doce de leite",
+        "cents": 2340,
+        "description": "6 unidades"
+      },
+      {
+        "name": "Bolinho de chuva de ganache",
+        "cents": 2740,
+        "description": "6 unidades"
+      },
+      {
+        "name": "Bolinho de chuva de Nutella",
+        "cents": 3190,
+        "description": "6 unidades"
+      },
+      {
+        "name": "Brigadeiro",
+        "cents": 800,
+        "description": ""
+      },
+      {
+        "name": "Bolo gelado",
+        "cents": 1290,
+        "description": ""
+      },
+      {
+        "name": "Banoffe",
+        "cents": 1690,
+        "description": ""
+      },
+      {
+        "name": "Cheesecake",
+        "cents": 1890,
+        "description": ""
+      },
+      {
+        "name": "Fatia de bolo Matilda",
+        "cents": 2100,
+        "description": ""
+      },
+      {
+        "name": "Brownie ganache",
+        "cents": 1790,
+        "description": ""
+      },
+      {
+        "name": "Brownie ganache com sorvete",
+        "cents": 2290,
+        "description": ""
+      }
+    ]
+  },
+  {
+    "title": "Salgados",
+    "pic": null,
+    "items": [
+      {
+        "name": "Torta de frango",
+        "cents": 2490,
+        "description": "Massa podre, frango com Catupiry e queijo extra"
+      },
+      {
+        "name": "Quiche de alho-poró",
+        "cents": 1790,
+        "description": ""
+      },
+      {
+        "name": "Quiche de palmito",
+        "cents": 1790,
+        "description": ""
+      },
+      {
+        "name": "Quiche de brócolis com bacon",
+        "cents": 1790,
+        "description": ""
+      },
+      {
+        "name": "Pão de queijo",
+        "cents": 1990,
+        "description": "8 unidades, 180 g"
+      },
+      {
+        "name": "Pão de queijo grande",
+        "cents": 1650,
+        "description": "140 g"
+      },
+      {
+        "name": "Pão de queijo com Catupiry",
+        "cents": 1990,
+        "description": "140 g"
+      },
+      {
+        "name": "Pão de queijo com pernil",
+        "cents": 2190,
+        "description": "140 g"
+      },
+      {
+        "name": "Pão de queijo com frango e Catupiry",
+        "cents": 2250,
+        "description": ""
+      },
+      {
+        "name": "Pão de queijo com costela",
+        "cents": 2690,
+        "description": "140 g"
+      },
+      {
+        "name": "Pão de queijo com salame e queijo",
+        "cents": 2690,
+        "description": "140 g"
+      },
+      {
+        "name": "Pão de queijo com goiabada",
+        "cents": 2590,
+        "description": "140 g"
+      },
+      {
+        "name": "Pão de queijo com doce de leite",
+        "cents": 2690,
+        "description": "140 g"
+      },
+      {
+        "name": "Pão de queijo com ganache",
+        "cents": 2690,
+        "description": "140 g"
+      },
+      {
+        "name": "Pão de queijo com Nutella",
+        "cents": 2890,
+        "description": "140 g"
+      }
+    ]
+  },
+  {
+    "title": "Toasts",
+    "pic": null,
+    "items": [
+      {
+        "name": "Toast italiano",
+        "cents": 2590,
+        "description": "3 toasts na manteiga com queijo, tomate e pesto"
+      },
+      {
+        "name": "Toast brasileiro",
+        "cents": 2890,
+        "description": "3 toasts na manteiga com ovo mexido e bacon tostado"
+      },
+      {
+        "name": "Toast mineiro",
+        "cents": 2890,
+        "description": "3 toasts na manteiga com pernil e farofa de torresmo"
+      },
+      {
+        "name": "Toast chocolate e castanha",
+        "cents": 3290,
+        "description": "3 toasts na manteiga com ganache e castanhas"
+      },
+      {
+        "name": "Toast frutas vermelhas",
+        "cents": 3290,
+        "description": "3 toasts na manteiga com geleia de frutas vermelhas"
+      },
+      {
+        "name": "Toast banana flambada",
+        "cents": 3290,
+        "description": "3 toasts na manteiga com doce de leite, banana flambada e canela"
+      }
+    ]
+  },
+  {
+    "title": "Tapiocas",
+    "pic": null,
+    "items": [
+      {
+        "name": "Tapioca margherita",
+        "cents": 1990,
+        "description": "Queijo, tomate-cereja e pesto"
+      },
+      {
+        "name": "Tapioca 3 queijos",
+        "cents": 2390,
+        "description": "Mussarela, Catupiry, parmesão, pesto e tomate-cereja"
+      },
+      {
+        "name": "Tapioca portuguesa",
+        "cents": 2390,
+        "description": "Queijo, presunto, ovo cozido, ervilha, milho, orégano e tomate"
+      },
+      {
+        "name": "Tapioca de frango e Catupiry",
+        "cents": 2290,
+        "description": "Frango desfiado com Catupiry"
+      },
+      {
+        "name": "Tapioca de pernil com queijo",
+        "cents": 2290,
+        "description": "Pernil desfiado com queijo"
+      },
+      {
+        "name": "Tapioca de costela com queijo",
+        "cents": 2490,
+        "description": "Costela bovina com queijo"
+      },
+      {
+        "name": "Tapioca de doce de leite e banana",
+        "cents": 1990,
+        "description": "Doce de leite artesanal, banana e canela"
+      },
+      {
+        "name": "Tapioca de leite condensado e coco",
+        "cents": 1990,
+        "description": "Leite condensado e coco flocado"
+      }
+    ]
+  },
+  {
+    "title": "Crepiocas",
+    "pic": null,
+    "items": [
+      {
+        "name": "Crepioca margherita",
+        "cents": 2090,
+        "description": "Queijo, tomate-cereja e pesto"
+      },
+      {
+        "name": "Crepioca 3 queijos",
+        "cents": 2390,
+        "description": "Mussarela, Catupiry, parmesão, pesto e tomate-cereja"
+      },
+      {
+        "name": "Crepioca portuguesa",
+        "cents": 2490,
+        "description": "Queijo, presunto, ovo cozido, ervilha, milho, orégano e tomate"
+      },
+      {
+        "name": "Crepioca de frango e Catupiry",
+        "cents": 2390,
+        "description": "Frango desfiado com Catupiry"
+      },
+      {
+        "name": "Crepioca de pernil com queijo",
+        "cents": 2390,
+        "description": "Pernil desfiado com queijo"
+      },
+      {
+        "name": "Crepioca de costela com queijo",
+        "cents": 2590,
+        "description": "Costela bovina com queijo"
+      }
+    ]
+  },
+  {
+    "title": "Lanches",
+    "pic": 9,
+    "items": [
+      {
+        "name": "Bauru americano",
+        "cents": 3290,
+        "description": "Ciabatta, aioli, alface, tomate, presunto, queijo e ovo"
+      },
+      {
+        "name": "Bauru pernil",
+        "cents": 3290,
+        "description": "Ciabatta, aioli, pernil, vinagrete e mussarela"
+      },
+      {
+        "name": "Bauru frango",
+        "cents": 3290,
+        "description": "Ciabatta, aioli, frango desfiado e Catupiry na chapa"
+      },
+      {
+        "name": "Bauru tradicional",
+        "cents": 2490,
+        "description": "Ciabatta, aioli, alface, tomate, presunto e queijo"
+      },
+      {
+        "name": "Bauru italiano",
+        "cents": 3290,
+        "description": "Ciabatta, aioli, alface, tomate, salame e queijo"
+      },
+      {
+        "name": "Bauru margherita",
+        "cents": 2490,
+        "description": "Ciabatta, aioli, tomate-cereja, queijo e pesto"
+      },
+      {
+        "name": "Bauru costela",
+        "cents": 3290,
+        "description": "Ciabatta, aioli, costela, queijo, alface e tomate"
+      },
+      {
+        "name": "Pão na chapa",
+        "cents": 890,
+        "description": "Pão francês com manteiga"
+      },
+      {
+        "name": "Pão na chapa com queijo",
+        "cents": 1590,
+        "description": "Pão francês com manteiga e mussarela"
+      },
+      {
+        "name": "Pão na chapa com Catupiry",
+        "cents": 1590,
+        "description": "Pão francês com manteiga e Catupiry"
+      },
+      {
+        "name": "Pão na chapa com queijo minas",
+        "cents": 1690,
+        "description": "Pão francês com manteiga e queijo minas"
+      },
+      {
+        "name": "Pão com ovo",
+        "cents": 1190,
+        "description": "Pão francês, maionese e um ovo mexido na manteiga"
+      },
+      {
+        "name": "Misto quente",
+        "cents": 1590,
+        "description": "Pão francês com presunto e queijo na chapa"
+      },
+      {
+        "name": "Omelete",
+        "cents": 1190,
+        "description": "Ovo, orégano e tomate"
+      },
+      {
+        "name": "Omelete de presunto e queijo",
+        "cents": 1890,
+        "description": "Ovo, orégano, presunto e queijo"
+      },
+      {
+        "name": "Omelete de frango com Catupiry",
+        "cents": 2290,
+        "description": "Ovo, orégano, frango e Catupiry"
+      },
+      {
+        "name": "Ovo mexido",
+        "cents": 1490,
+        "description": "3 ovos na manteiga com orégano e Catupiry"
+      },
+      {
+        "name": "Café americano",
+        "cents": 3250,
+        "description": "3 ovos mexidos, bacon tostado, pão na chapa e salsicha Hans"
+      },
+      {
+        "name": "Salada",
+        "cents": 1590,
+        "description": "Alface, tomate-cereja, palmito, milho, ervilha e pesto"
+      }
+    ]
+  },
+  {
+    "title": "Extras para lanches",
+    "pic": null,
+    "items": [
+      {
+        "name": "Ovo",
+        "cents": 350,
+        "description": ""
+      },
+      {
+        "name": "Pesto",
+        "cents": 400,
+        "description": ""
+      },
+      {
+        "name": "Presunto",
+        "cents": 400,
+        "description": ""
+      },
+      {
+        "name": "Bacon",
+        "cents": 600,
+        "description": ""
+      },
+      {
+        "name": "Mussarela",
+        "cents": 600,
+        "description": ""
+      },
+      {
+        "name": "Catupiry",
+        "cents": 600,
+        "description": ""
+      }
+    ]
+  }
+]

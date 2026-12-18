@@ -1,0 +1,1 @@
+{"name":"tertulia-by-balde","private":true,"packageManager":"pnpm@10.32.1","scripts":{"build":"turbo run build"},"devDependencies":{"turbo":"^2.5.0"}}
