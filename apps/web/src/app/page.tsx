@@ -7,7 +7,8 @@ import type {createStage} from './beans'
 
 const base='/tertulia-by-balde/',menu=base+'cardapio/'
 const strip=[5,1,6,12,2,4]
-const clips=['4074925','6201667','6715426']
+const clips=['4074925',null,'6715426']
+const angle=360/c.slides.length
 type Stage=Awaited<ReturnType<typeof createStage>>
 export default function Home(){
  const [running,play]=useState(false),[open,toggle]=useState(false),[step,setStep]=useState(0)
@@ -15,7 +16,7 @@ export default function Home(){
  const [canDrop,allow]=useState(true),[edge,atEdge]=useState(true)
  const canvas=useRef<HTMLCanvasElement>(null),stage=useRef<Stage|null>(null)
  const menuButton=useRef<HTMLButtonElement>(null),fired=useRef(false)
- const slide=(step%4+4)%4
+ const slide=(step%c.slides.length+c.slides.length)%c.slides.length
  useEffect(()=>{
   const q=matchMedia('(prefers-reduced-motion: reduce)'),sync=()=>play(!q.matches)
   sync();q.addEventListener('change',sync)
@@ -114,8 +115,8 @@ export default function Home(){
  <section id="sabores" className="wheel">
   <p>{c.tag}</p>
   <div className="titles">{c.slides.map((label,i)=><h2 key={i} className={slide===i?'current':''} aria-hidden={slide!==i}>{label}</h2>)}</div>
-  <div className="rotor" style={{transform:'translate(-50%,-25%) rotate('+(45-step*90)+'deg)'}}>
-   {c.slides.map((_,i)=><div key={i} className="arm" style={{transform:'rotate('+(90*i-45)+'deg)'}}><span className={'product '+['p0','p1','p2','p3'][i]+(i===0?' spinning':'')}/></div>)}
+  <div className="rotor" style={{transform:'translate(-50%,-25%) rotate('+(45-step*angle)+'deg)'}}>
+   {c.slides.map((_,i)=><div key={i} className="arm" style={{transform:'rotate('+(angle*i-45)+'deg)'}}><span className={'product '+['p0','p1','p2','bolinhos','p3'][i]+(i===0?' spinning':'')}/></div>)}
   </div>
   <div className="switches">{[-1,1].map(n=><button key={n} aria-label={n<0?c.prev:c.next} onClick={()=>{hold(true);setStep(i=>i+n)}}>{n<0?'←':'→'}</button>)}<button className="control" onClick={()=>{hold(running&&!manual);if(!running)play(true)}}><span aria-hidden>{running&&!manual?'Ⅱ':'▶'}</span>{running&&!manual?c.pause:c.play}</button></div>
  </section>
@@ -125,7 +126,7 @@ export default function Home(){
    <h2 className="enter">{c.browse.slice(0,-2)}<span className="cupMark"><span className="product p0"/>{c.browse.at(-2)}</span>{c.browse.slice(-1)}</h2>
    <div className="categories">{c.cards.map(([title,desc,id,pic],i)=>
     <a className="feature enter" key={title} href={menu+'?grupo='+id}>
-     <div className="categoryPhoto"><img loading="lazy" alt="" src={base+pic+'.webp'}/><video muted playsInline loop preload="none" src={base+clips[i]+'.mp4'}/></div>
+     <div className="categoryPhoto"><img loading="lazy" alt={pic==='bolinhos'?'Seis bolinhos de chuva com açúcar e canela':''} src={base+pic+'.webp'}/>{clips[i]&&<video muted playsInline loop preload="none" src={base+clips[i]+'.mp4'}/>}</div>
      <div className="cardText"><h3>{title}</h3><p>{desc}</p></div>
     </a>)}</div>
   </div>

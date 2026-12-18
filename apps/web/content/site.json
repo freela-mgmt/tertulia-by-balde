@@ -32,6 +32,7 @@
     "Cappuccino.",
     "Brownie com sorvete.",
     "Bauru tradicional.",
+    "Bolinho de chuva.",
     "Pão de queijo."
   ],
   "browse": "Um café e algo mais",
@@ -46,7 +47,7 @@
       "Doces",
       "O bolinho de chuva vem em seis. Tradicional, com banana, goiabada, doce de leite, ganache ou Nutella.",
       4,
-      8
+      "bolinhos"
     ],
     [
       "Café americano",

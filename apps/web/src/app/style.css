@@ -99,6 +99,7 @@ header img,.heroBtn img{@apply size-6}
 .arm{@apply absolute inset-0 pointer-events-none}
 .product{background-image:url('/tertulia-by-balde/produtos.webp');background-size:200% 200%;display:block;aspect-ratio:1}
 .p0{background-position:0 0}.p1{background-position:100% 0}.p2{background-position:0 100%}.p3{background-position:100% 100%}
+.product.bolinhos{background:url('/tertulia-by-balde/bolinhos-recorte.webp') center/contain no-repeat}
 .arm .product{width:44%;position:absolute;left:28%;top:-7%}
 .spinning{animation:spin 3s linear infinite}
 @keyframes spin{to{rotate:360deg}}
@@ -124,6 +125,8 @@ header img,.heroBtn img{@apply size-6}
 .feature{@apply flex flex-col gap-5 min-w-0;transition:none}
 .categoryPhoto{@apply relative overflow-hidden rounded-2xl h-[400px]}
 .categoryPhoto img,.categoryPhoto video{@apply absolute w-full h-full inset-0 object-cover}
+.categoryPhoto img:only-child{transition:transform .65s ease}
+.alive .feature:is(:hover,:focus-visible) img:only-child{transform:scale(1.06)}
 .categoryPhoto video{opacity:0;transition:opacity .2s}
 .alive .feature:is(:hover,:focus-visible) video{opacity:1}
 .cardText{@apply grow p-[3.75vw] py-20 rounded-2xl border border-white/80 bg-deep/30;min-height:26rem}
@@ -235,7 +238,7 @@ header img,.heroBtn img{@apply size-6}
  .titles h2{max-width:96%;font-size:min(7.5vw,9rem)}
  .rotor{top:70.66%}
  .arm .product{width:39.6%;left:30.2%;top:-11.05%}
- .arm .p1{width:36%;left:32%;top:-9.25%}
+ .arm .p1,.arm .bolinhos{width:36%;left:32%;top:-9.25%}
  .arm .p2,.arm .p3{width:42%;left:29%;top:-12.25%}
 }
 @media(min-width:768px) and (max-width:991px){
