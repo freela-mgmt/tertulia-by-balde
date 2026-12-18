@@ -1,6 +1,6 @@
 # Prévia de 18/12/2026
 T0. Inclui início, destaques, menu do salão com filtros locais e contato externo. O conteúdo vem do [cardápio da casa](https://canva.link/cardapiotertulia). Fotografias ilustrativas sob licença Unsplash. Vídeos sob licença Pexels. Acessos ao iFood e WhatsApp abrem serviços externos. Sem checkout.
- 
+
 Tipografia Playfair Display e Inter, cores em packages/config-tailwind, marca tipográfica em packages/design-system. O modo de movimento reduzido suspende o filme e a composição circular. Apenas build e Lighthouse por padrão.
 
 - [0.webp](https://images.unsplash.com/photo-1442512595331-e89e73853f31) · [Licença](https://unsplash.com/license)
